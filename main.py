@@ -56,6 +56,7 @@ def add_student(students):
 def view_students(students):
     if not students:
         print("No Student records found")
+        return
     print("\n===== STUDENT RECORDS =====")
     for student_id, details in students.items():
         print(f"\nStudent ID: {student_id}")
