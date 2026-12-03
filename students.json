@@ -1,0 +1,17 @@
+{
+    "ST001": {
+        "name": "Faith",
+        "age": 20,
+        "course": "Python"
+    },
+    "ST002": {
+        "name": "Emmanuel",
+        "age": 19,
+        "course": "Incoming"
+    },
+    "ST003": {
+        "name": "Leke",
+        "age": 20,
+        "course": "HTML $ CSS"
+    }
+}
